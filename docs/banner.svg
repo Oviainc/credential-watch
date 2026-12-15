@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0d1526"/>
+  <circle cx="1026" cy="150" r="86" fill="none" stroke="#22d3ee" stroke-width="3" opacity="0.55"/>
+  <circle cx="1026" cy="126" r="34" fill="#22d3ee"/>
+  <polygon points="1012,146 1040,146 1054,222 998,222" fill="#22d3ee"/>
+  <text x="60" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#ffffff" letter-spacing="3">Credential Watch</text>
+  <text x="64" y="203" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#22d3ee">Identifiants Fuités Veillés · the exposure watch</text>
+  <text x="64" y="250" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.65">Ovia Inc</text>
+</svg>

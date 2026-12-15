@@ -1,0 +1,11 @@
+address,firm,person_name,role,status,enrolled_date
+marie.tremblay@cliniquelumiere.example,Clinique Dentaire Lumiere,Marie Tremblay,Dentist,active,2026-01-15
+reception@cliniquelumiere.example,Clinique Dentaire Lumiere,Front desk,Reception,active,2026-01-15
+jose.costa@cliniquelumiere.example,Clinique Dentaire Lumiere,Jose Costa,Hygienist,active,2026-02-01
+direction@cliniquelumiere.example,Clinique Dentaire Lumiere,Aline Roy,Clinic director,active,2026-01-15
+ancien.employe@cliniquelumiere.example,Clinique Dentaire Lumiere,Former staff,Dental assistant,former,2025-06-01
+sylvie.gagnon@comptarivesud.example,Comptabilite Rive-Sud inc.,Sylvie Gagnon,Senior accountant,active,2026-01-20
+karim.haddad@comptarivesud.example,Comptabilite Rive-Sud inc.,Karim Haddad,Accountant,active,2026-03-01
+paie@comptarivesud.example,Comptabilite Rive-Sud inc.,Payroll desk,Payroll,active,2026-01-20
+info@comptarivesud.example,Comptabilite Rive-Sud inc.,General inbox,Office,active,2026-01-20
+stagiaire.2024@comptarivesud.example,Comptabilite Rive-Sud inc.,Former intern,Intern,former,2024-05-01

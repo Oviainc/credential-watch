@@ -1,0 +1,12 @@
+address,source,first_seen_date,credential_type
+marie.tremblay@cliniquelumiere.example,ForumDump-2025 (fictional),2026-11-30,password_hash
+marie.tremblay@cliniquelumiere.example,ForumDump-2025 (fictional),2026-11-30,token
+MARIE.TREMBLAY@cliniquelumiere.example,Collection-2026-Q3 (fictional),2026-12-02,password
+reception@cliniquelumiere.example,ComboList-Nov2026 (fictional),2026-12-10,password
+direction@cliniquelumiere.example,Collection-2026-Q3 (fictional),2026-12-13,token
+ancien.employe@cliniquelumiere.example,ForumDump-2025 (fictional),2026-09-01,password
+sylvie.gagnon@comptarivesud.example,ComboList-Nov2026 (fictional),2026-12-05,password
+paie@comptarivesud.example,Collection-2026-Q3 (fictional),2026-12-07,other
+stagiaire.2024@comptarivesud.example,ComboList-Nov2026 (fictional),2026-11-20,password_hash
+visiteur@unrelated.example,ForumDump-2025 (fictional),2026-10-01,password
+admin@othercorp.example,ComboList-Nov2026 (fictional),2026-11-11,password_hash
