@@ -3,7 +3,7 @@
 ![Credential Watch](docs/banner.svg)
 
 A leaked-credential exposure watch and reset chase register
-for firms (IDEA #52 in the OVIA income-ideas programme).
+for firms.
 Staff and executive mailboxes surface in third-party
 breaches and combolists, insurers and enterprise clients now
 ask how leaked credentials are watched, and at most firms

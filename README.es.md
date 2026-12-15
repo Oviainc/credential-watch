@@ -3,8 +3,7 @@
 ![Credential Watch](docs/banner.svg)
 
 Una vigilancia de credenciales filtradas y un registro de
-persecución de restablecimientos para empresas (idea
-n.º 52 del programa de ideas de ingresos de OVIA). Los
+persecución de restablecimientos para empresas. Los
 buzones de empleados y directivos aparecen en brechas de
 terceros y en listas combinadas, las aseguradoras y los
 clientes empresariales ahora preguntan cómo se vigilan

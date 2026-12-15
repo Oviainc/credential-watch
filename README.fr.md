@@ -3,8 +3,7 @@
 ![Credential Watch](docs/banner.svg)
 
 Une veille des identifiants fuités et un registre de
-relance des réinitialisations pour les entreprises
-(idée no 52 du programme d'idées de revenus d'OVIA). Les
+relance des réinitialisations pour les entreprises. Les
 boîtes aux lettres des employés et des dirigeants
 apparaissent dans des brèches de tiers et des listes
 combinées, les assureurs et les clients d'entreprise

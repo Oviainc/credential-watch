@@ -1,5 +1,4 @@
-"""Credential Watch: Identifiants Fuites Veilles (IDEA #52 in
-the OVIA income-ideas programme).
+"""Credential Watch: Identifiants Fuités Veillés.
 
 Reads a firm's watchlist of email addresses, one or more
 breach-corpus exports and a resets file, and keeps the
